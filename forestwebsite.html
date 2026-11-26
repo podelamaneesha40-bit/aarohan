@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tribal Land & Forest Rights Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<header class="navbar">
+
+    <div class="logo">
+        🌿 Tribal Rights Portal
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About FRA</a>
+        <a href="#apply">Apply</a>
+        <a href="#track">Track Application</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="languageBtn">తెలుగు</button>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Tribal Land and Forest Rights Application Portal</h1>
+
+        <h2>Protecting Tribal Communities and Their Forest Rights</h2>
+
+        <p>
+            A digital platform to help tribal communities apply for
+            land rights, submit documents, and track their applications.
+        </p>
+
+        <a href="#apply" class="btn">Apply for Forest Rights</a>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES SECTION -->
+<section class="features">
+
+    <h2>Our Services</h2>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <div class="icon">📝</div>
+            <h3>Online Application</h3>
+            <p>Submit applications for individual and community forest rights.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">📄</div>
+            <h3>Document Upload</h3>
+            <p>Upload identity documents, land records, and supporting evidence.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">📍</div>
+            <h3>Land Information</h3>
+            <p>Provide village, survey details, and forest land information.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">🔍</div>
+            <h3>Application Tracking</h3>
+            <p>Track the progress of your application using your application ID.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT FRA SECTION -->
+<section class="about" id="about">
+
+    <h2>About Forest Rights Act</h2>
+
+    <p>
+        The Scheduled Tribes and Other Traditional Forest Dwellers
+        (Recognition of Forest Rights) Act, 2006 recognizes and vests
+        forest rights and occupation of forest land in eligible
+        forest-dwelling Scheduled Tribes and other traditional
+        forest dwellers, subject to the provisions of the Act.
+    </p>
+
+    <div class="about-box">
+
+        <h3>Types of Forest Rights</h3>
+
+        <ul>
+            <li>Individual Forest Rights (IFR)</li>
+            <li>Community Forest Rights (CFR)</li>
+            <li>Community Forest Resource Rights</li>
+            <li>Rights over minor forest produce</li>
+            <li>Rights related to traditional forest use</li>
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- APPLICATION FORM -->
+<section class="application" id="apply">
+
+    <h2>Forest Rights Application Form</h2>
+
+    <p>Fill in your details to submit a new application.</p>
+
+    <form id="applicationForm">
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>Applicant Name *</label>
+                <input type="text" id="name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Father / Husband Name</label>
+                <input type="text" id="guardian">
+            </div>
+
+            <div class="form-group">
+                <label>Mobile Number *</label>
+                <input type="tel" id="mobile" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>Aadhaar Number (Optional)</label>
+                <input type="text" id="aadhaar" maxlength="12">
+            </div>
+
+            <div class="form-group">
+                <label>State *</label>
+                <select id="state" required>
+                    <option value="">Select State</option>
+                    <option>Andhra Pradesh</option>
+                    <option>Telangana</option>
+                    <option>Odisha</option>
+                    <option>Chhattisgarh</option>
+                    <option>Jharkhand</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>District *</label>
+                <input type="text" id="district" required>
+            </div>
+
+            <div class="form-group">
+                <label>Village *</label>
+                <input type="text" id="village" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gram Panchayat</label>
+                <input type="text" id="panchayat">
+            </div>
+
+            <div class="form-group">
+                <label>Tribal Community / Tribe</label>
+                <input type="text" id="tribe">
+            </div>
+
+            <div class="form-group">
+                <label>Application Type *</label>
+
+                <select id="applicationType" required>
+
+                    <option value="">Select Application Type</option>
+
+                    <option value="Individual Forest Rights">
+                        Individual Forest Rights (IFR)
+                    </option>
+
+                    <option value="Community Forest Rights">
+                        Community Forest Rights (CFR)
+                    </option>
+
+                    <option value="Community Forest Resource">
+                        Community Forest Resource Rights
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+                <label>Land Area (Acres)</label>
+                <input type="number" id="landArea" min="0" step="0.01">
+            </div>
+
+            <div class="form-group">
+                <label>Survey Number</label>
+                <input type="text" id="surveyNumber">
+            </div>
+
+            <div class="form-group">
+                <label>Latitude</label>
+                <input type="text" id="latitude" placeholder="GPS Latitude">
+            </div>
+
+            <div class="form-group">
+                <label>Longitude</label>
+                <input type="text" id="longitude" placeholder="GPS Longitude">
+            </div>
+
+        </div>
+
+        <div class="form-group full-width">
+
+            <label>Land / Forest Description</label>
+
+            <textarea id="description"
+                rows="4"
+                placeholder="Describe your land, forest use, and claim details"></textarea>
+
+        </div>
+
+
+        <!-- DOCUMENT UPLOAD -->
+        <div class="form-group full-width">
+
+            <label>Upload Supporting Documents</label>
+
+            <input type="file"
+                   id="documents"
+                   multiple
+                   accept=".pdf,.jpg,.jpeg,.png">
+
+            <small>
+                Accepted formats: PDF, JPG, JPEG, PNG
+            </small>
+
+        </div>
+
+
+        <!-- PHOTO UPLOAD -->
+        <div class="form-group full-width">
+
+            <label>Upload Land / Forest Photographs</label>
+
+            <input type="file"
+                   id="landPhotos"
+                   multiple
+                   accept="image/*">
+
+        </div>
+
+
+        <div class="checkbox-group">
+
+            <input type="checkbox" id="consent" required>
+
+            <label for="consent">
+                I confirm that the information provided is correct.
+            </label>
+
+        </div>
+
+
+        <button type="submit" class="submit-btn">
+            Submit Application
+        </button>
+
+        <button type="reset" class="reset-btn">
+            Reset Form
+        </button>
+
+    </form>
+
+    <div id="successMessage"></div>
+
+</section>
+
+
+<!-- APPLICATION TRACKING -->
+<section class="tracking" id="track">
+
+    <h2>Track Your Application</h2>
+
+    <p>Enter your application ID to check the current status.</p>
+
+    <div class="tracking-box">
+
+        <input type="text"
+               id="trackingId"
+               placeholder="Enter Application ID">
+
+        <button onclick="trackApplication()">
+            Track
+        </button>
+
+    </div>
+
+    <div id="trackingResult"></div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2>Contact & Support</h2>
+
+    <p>For assistance with forest rights applications, contact your local Gram Sabha or the relevant Forest Rights Committee.</p>
+
+    <p><strong>Portal Support:</strong> Tribal Land & Forest Rights Helpdesk</p>
+
+    <p><strong>Email:</strong> support@tribalrights.example</p>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+        © 2026 Tribal Land and Forest Rights Application Portal
+    </p>
+
+    <p>
+        Empowering Tribal Communities | Protecting Forest Rights
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
